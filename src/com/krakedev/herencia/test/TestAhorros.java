@@ -20,9 +20,6 @@ public class TestAhorros {
 		Hijo hijo = new Hijo(2, 7, 4);
 		hijo.ahorrar(monto);
 		System.out.println("Total ahorrado por el hijo: " + hijo.getTotalAhorrado());
-		
-		
-
 	}
 
 }

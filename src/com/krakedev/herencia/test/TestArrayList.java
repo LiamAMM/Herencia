@@ -10,21 +10,21 @@ public class TestArrayList {
 		// TODO Auto-generated method stub
 		ArrayList<Hija> listaDeHijas = new ArrayList<Hija>();
 		
-		Hija hija1 = new Hija();
+		Hija hija1 = new Hija(2, 3);
 		
 		hija1.setDefectos(2);
 		hija1.setVirtudes(4);
 		
 		listaDeHijas.add(hija1);
 		
-		Hija hija2 = new Hija();
+		Hija hija2 = new Hija(5, 1);
 		
 		hija2.setDefectos(6);
 		hija2.setVirtudes(1);
 		
 		listaDeHijas.add(hija2);
 		
-		Hija hija3 = new Hija();
+		Hija hija3 = new Hija(5, 1);
 		
 		hija3.setDefectos(1);
 		hija3.setVirtudes(2);
