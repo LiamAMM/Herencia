@@ -7,7 +7,7 @@ public class TestToString {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		Padre p = new Padre(2,3);
+		Padre p = new Padre("Carlos", 2,3);
 		
 		System.out.println(p);
 		

@@ -7,7 +7,7 @@ public class TestHerencia {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		Hija hija = new Hija(2,1);
+		Hija hija = new Hija("Maria", 2,1);
 		
 		hija.setVirtudes(5);
 		hija.setDefectos(3);

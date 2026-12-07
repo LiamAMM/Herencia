@@ -9,17 +9,19 @@ public class TestAhorros {
 	public static void main(String[] args) {
 		double monto = 100;
 		
-		Padre padre = new Padre(5, 10);
+		Padre padre = new Padre("Carlos", 5, 10);
 		padre.ahorrar(monto);
-		System.out.println("Total ahorrado por el padre: " + padre.getTotalAhorrado());
+		System.out.println(padre);
 		
-		Hija hija = new Hija(3, 8);
+		Hija hija = new Hija("Maria", 3, 8);
 		hija.ahorrar(monto);
-		System.out.println("Total ahorrado por la hija: " + hija.getTotalAhorrado());
+		System.out.println(hija);
 		
-		Hijo hijo = new Hijo(2, 7, 4);
+		
+		Hijo hijo = new Hijo("Juan", 2, 7, 4);
 		hijo.ahorrar(monto);
-		System.out.println("Total ahorrado por el hijo: " + hijo.getTotalAhorrado());
+		System.out.println(hijo);
+		
 	}
 
 }

@@ -4,6 +4,7 @@ public class Padre {
 	private int defectos;
 	private int virtudes;
 	private double totalAhorrado;
+	private String nombre;
 	
 //	@Override
 //	public String toString() {
@@ -14,18 +15,16 @@ public class Padre {
 //		System.out.println("Soy el constructor vacio del Padre");
 //	}
 	
-	public Padre(int defectos, int virtudes) {
+	public Padre(String nombre, int defectos, int virtudes) {
+		this.nombre = nombre;
 		this.defectos = defectos;
 		this.virtudes = virtudes;
 	}
 	
-	
 	@Override
 	public String toString() {
-		return "Hola";
+		return "Padre [nombre= " + nombre + ", defectos=" + defectos + ", virtudes=" + virtudes + "]";
 	}
-	
-	
 	
 	public int getDefectos() {
 		return defectos;
@@ -51,7 +50,16 @@ public class Padre {
 		this.totalAhorrado = totalAhorrado;
 	}
 	
+	public String getNombre() {
+		return nombre;
+	}
+	
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+	
 	public void imprimir() {
+		System.out.println("Nombre: " + nombre);
 		System.out.println("Virtudes: " + virtudes);
 		System.out.println("Defectos: " + defectos);
 	}

@@ -6,7 +6,7 @@ public class TestHijo {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Hijo hijo = new Hijo(5, 10, 15);
+		Hijo hijo = new Hijo("Juan", 5, 10, 15);
 		System.out.println(hijo);
 	}
 
